@@ -75,10 +75,10 @@ html[lang="ar"] .brand-mark{font-family:'Fraunces',Georgia,serif}
 .hero-veil{
   position:absolute;inset:0;
   background:
-    linear-gradient(to top,rgba(10,8,6,.96) 0%,rgba(10,8,6,.8) 34%,rgba(10,8,6,.52) 66%,rgba(10,8,6,.62) 100%);
+    linear-gradient(to top,rgba(10,8,6,.96) 0%,rgba(10,8,6,.82) 34%,rgba(10,8,6,.56) 66%,rgba(10,8,6,.74) 100%);
 }
 .hero-inner{position:relative;z-index:2;width:100%;max-width:var(--max);margin-inline:auto;padding:0 var(--pad) clamp(72px,12vh,140px);color:#fff}
-.eyebrow{font-size:11.5px;letter-spacing:.3em;text-transform:uppercase;opacity:.82;margin-bottom:22px}
+.eyebrow{font-size:11.5px;letter-spacing:.3em;text-transform:uppercase;opacity:.95;margin-bottom:22px;text-shadow:0 1px 14px rgba(0,0,0,.7)}
 html[lang="ar"] .eyebrow{letter-spacing:.06em;font-size:13px}
 .hero h1{text-shadow:0 2px 34px rgba(0,0,0,.5);font-size:clamp(42px,7.4vw,104px);font-weight:300;line-height:1.02;letter-spacing:-.02em;max-width:16ch}
 html[lang="ar"] .hero h1{font-size:clamp(38px,6.6vw,88px);font-weight:800;line-height:1.28;max-width:20ch}
